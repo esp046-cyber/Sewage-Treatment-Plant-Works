@@ -1,6 +1,20 @@
-# STP SCADA Engineer Working Guide 2026 (PWA)
-1. Unzip and upload all files (including the `.well-known` folder) to the root of the `Sewage-Treatment-Plant-Works` repository.
-2. In GitHub: Settings > Pages > Deploy from branch > `main` / root.
-3. Open https://esp046-cyber.github.io/Sewage-Treatment-Plant-Works/ and check: install prompt appears, airplane mode still loads the app.
-4. When you change files, bump `V` in `sw.js` so users get the update toast.
-Note: `.well-known/assetlinks.json` is a template; GitHub Pages only serves it from a user-site root, so it is for reference.
+# HLW SCADA Engineer Working Guide 2026 (PWA)
+## Deploy to GitHub Pages
+1. Unzip and upload every file (including the `.well-known` folder) to the root of the `Hazardous-Liquid-Waste-Plant-Works` repository.
+2. Settings > Pages > Deploy from branch > `main` / root.
+3. Open https://esp046-cyber.github.io/Hazardous-Liquid-Waste-Plant-Works/ and check that the install prompt appears and that airplane mode still loads the app.
+4. When you change any file, bump the cache name `V` in `sw.js` so users get the update toast.
+
+## `.well-known/assetlinks.json` caveat
+Digital Asset Links must be served from the **root of a domain** (`https://host/.well-known/assetlinks.json`). A project page at `esp046-cyber.github.io/Hazardous-Liquid-Waste-Plant-Works/` is a sub-path, so Android will **not** read this file from there. It is a template only. To use it for a Trusted Web Activity, either put it in a `esp046-cyber.github.io` user-site repository, or host the app on a custom domain at its root, then replace the package name and the SHA-256 signing fingerprint.
+
+Note: the repository name `Hazardous-Liquid-Waste-Plant-Works` and the user `esp046-cyber` in `index.html` are assumptions. If your repository has a different name, update the two `og:` URLs and the `twitter:image` URL in `index.html`.
+
+## Changing the repository name (one command)
+Run `python set-repo.py YOUR_GITHUB_USER YOUR_REPO_NAME` in the unzipped folder. It rewrites the three absolute URLs in `index.html` (`og:url`, `og:image`, `twitter:image`). All other paths are relative.
+
+## Install help
+The "Install help" button in the header opens iOS and Android install steps. It is always visible so you can check it on desktop.
+
+## Draft content
+Safety, compliance and chemical-compatibility content is draft engineering guidance. Review it with your functional safety and process engineers, and take limits from the approved P&ID, C&E and the Dubai Municipality permit.
