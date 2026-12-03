@@ -40,3 +40,5 @@ svg.topo path{fill:none;stroke:var(--ac);stroke-width:2}.cp{min-height:44px;min-
 dialog{background:var(--sf);color:var(--tx);border:1px solid var(--ln);border-radius:var(--r);max-width:min(92vw,420px)}dialog::backdrop{background:#0008}pre{overflow-x:auto;background:var(--sf);border:1px solid var(--ln);border-radius:var(--r);padding:var(--s3);font:.85rem var(--m)}
 .scr{border:1px solid var(--ln);border-radius:var(--r);padding:var(--s3);margin-bottom:var(--s3)}
 @media print{.sign{display:block;margin-top:48px}.sign p{border-top:1px solid #000;padding-top:8px}header,#howto,dialog{display:none!important}}
+
+.banner .btn{color:var(--bg);border-color:var(--bg);margin-left:var(--s2)}.banner .btn:hover{background:color-mix(in srgb,var(--bg) 20%,transparent)}
