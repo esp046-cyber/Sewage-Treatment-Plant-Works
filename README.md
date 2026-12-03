@@ -11,10 +11,15 @@ Digital Asset Links must be served from the **root of a domain** (`https://host/
 Note: the repository name `Hazardous-Liquid-Waste-Plant-Works` and the user `esp046-cyber` in `index.html` are assumptions. If your repository has a different name, update the two `og:` URLs and the `twitter:image` URL in `index.html`.
 
 ## Changing the repository name (one command)
-Run `python set-repo.py YOUR_GITHUB_USER YOUR_REPO_NAME` in the unzipped folder. It rewrites the three absolute URLs in `index.html` (`og:url`, `og:image`, `twitter:image`). All other paths are relative.
+Run `python set-repo.py YOUR_GITHUB_USER YOUR_REPO_NAME` in the unzipped folder. It rewrites the four absolute URLs in `index.html` (`canonical`, `og:url`, `og:image`, `twitter:image`). All other paths are relative.
 
 ## Install help
 The "Install help" button in the header opens iOS and Android install steps. It is always visible so you can check it on desktop.
 
 ## Draft content
 Safety, compliance and chemical-compatibility content is draft engineering guidance. Review it with your functional safety and process engineers, and take limits from the approved P&ID, C&E and the Dubai Municipality permit.
+
+## Before you push
+1. **Delete `set-repo.py`** (run it first if you need to change the repository name). It is a helper, not part of the site.
+2. Keep the empty `.nojekyll` file in the root. It stops GitHub Pages from dropping folders that start with a dot, such as `.well-known/`.
+3. Upload everything else, including the hidden `.nojekyll` and `.well-known` entries (some file managers hide them).
