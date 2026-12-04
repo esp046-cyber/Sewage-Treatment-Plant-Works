@@ -42,3 +42,8 @@ dialog{background:var(--sf);color:var(--tx);border:1px solid var(--ln);border-ra
 @media print{.sign{display:block;margin-top:48px}.sign p{border-top:1px solid #000;padding-top:8px}header,#howto,dialog{display:none!important}}
 
 .banner .btn{color:var(--bg);border-color:var(--bg);margin-left:var(--s2)}.banner .btn:hover{background:color-mix(in srgb,var(--bg) 20%,transparent)}
+
+[hidden]{display:none!important}.th{display:flex;justify-content:space-between;align-items:center;gap:var(--s2)}.star{font-size:1.3rem;padding:0 var(--s3)}.chips{margin-bottom:var(--s4)}
+.hl{outline:3px solid var(--ac);outline-offset:2px;background:color-mix(in srgb,var(--ac) 18%,transparent);transition:background .3s ease}.nd.hl rect{stroke-width:6}
+.plain{list-style:none;padding:0;margin:0}.disc{color:var(--mu);font-size:.9rem}.le{border-bottom:1px solid var(--ln);padding:var(--s3) 0;overflow-wrap:anywhere}.out{overflow-wrap:anywhere}.jump .btn{white-space:normal;text-align:left}
+#pal{width:min(94vw,640px);max-height:80vh;overflow:auto;padding:var(--s4)}.pi{display:block;width:100%;text-align:left;min-height:44px;background:none;border:1px solid transparent;border-radius:var(--r);padding:var(--s2) var(--s3);cursor:pointer;color:var(--tx)}.pi:hover,.pi:focus-visible{border-color:var(--ac)}.pi small{color:var(--mu)}
