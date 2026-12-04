@@ -23,3 +23,11 @@ Safety, compliance and chemical-compatibility content is draft engineering guida
 1. **Delete `set-repo.py`** (run it first if you need to change the repository name). It is a helper, not part of the site.
 2. Keep the empty `.nojekyll` file in the root. It stops GitHub Pages from dropping folders that start with a dot, such as `.well-known/`.
 3. Upload everything else, including the hidden `.nojekyll` and `.well-known` entries (some file managers hide them).
+
+## Version 2.0 (Phase 1) features
+- **Command palette:** press `/` or `Ctrl+K` (`Cmd+K` on Mac), or use the Search button in the header. It searches guide steps, ISA-5.1 tags, faults, topology nodes, checklist items and calculators, then jumps to and highlights the match.
+- **Backup and restore:** on `#overview`, export one versioned JSON file with all app data, or restore from one. Restore validates the schema and asks for confirmation. Only these keys are saved: `done2`, `hdr`, `notes`, `pun`, `theme`, `iosShown`, `calclog`, `pins`.
+- **Pinned tools and calculation log:** star a calculator to pin it to `#overview`. Use *Save to log* on any calculator; the log supports copy, delete, JSON and CSV export.
+- **Calculators (6, with category chips):** 4–20 mA, 5-point loop calibration sheet (CSV slip), Ex-i entity checker, API 2350 stop distance and 110 % bund check, waste compatibility checker, and EtherNet/IP CIP connection and RPI planner (with DLR check).
+- All calculator results are nominal estimates. Verify against the approved project specification and the Rockwell manuals. Rockwell 1756-TD003 lists 256 CIP and 128 TCP connections for the 1756-EN2TR and 1756-EN2TP.
+- Service worker cache: `hlw-scada-v6`. Bump it in `sw.js` on every later change after the site is live.
